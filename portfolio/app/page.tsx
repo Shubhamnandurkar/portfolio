@@ -35,11 +35,11 @@ export default function Home() {
     initial={{ opacity: 0, scale: 0.9, y: -100 }}
     animate={{ opacity: 1, scale: 1, y: 10 }}
     transition={{ duration: 0.6 }}
-    className="relative w-full h-full object-cover z-20"
+    className="relative w-full h-full object-cover z-0 pointer-events-none"
   />
 </div>
       {/* HERO */}
-      <section className="text-center pt-9 pb-8">
+      <section className="relative z-30 text-center pt-9 pb-8">
         <motion.h1 
           initial={{ opacity: 0, y: -30 }} 
           animate={{ opacity: 1, y: 0 }}
@@ -56,24 +56,24 @@ export default function Home() {
         </p>
 
         {/* BUTTONS */}
-        <div className="mt-6 flex justify-center gap-4 flex-wrap">
+        <div className="relative z-30 mt-6 flex justify-center gap-4 flex-wrap">
       
 	{/* LinkedIn */}
 	<a
 	href="https://www.linkedin.com/in/shubham-k-nandurkar-9a8b04271/"
 	target="_blank"
 	rel="noopener noreferrer"
-	className="flex items-center gap-2 bg-blue-600 px-5 py-2 rounded-lg hover:bg-blue-500 hover:scale-105 transition"
+	className="group relative inline-flex items-center gap-2 bg-blue-600 px-5 py-2 rounded-lg overflow-hidden shadow-md hover:bg-blue-500 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/40 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 transition-all duration-300"
 	>
-	<FaLinkedin />
-	LinkedIn
+	<FaLinkedin className="transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
+	<span className="relative">LinkedIn</span>
 	</a>
           {/* Email */}
           <a
             href="mailto:nandurkar41@gmail.com"
-            className="flex items-center gap-2 bg-green-600 px-5 py-2 rounded-lg hover:bg-green-500 hover:scale-105 transition"
+            className="group inline-flex items-center gap-2 bg-green-600 px-5 py-2 rounded-lg shadow-md hover:bg-green-500 hover:scale-105 hover:shadow-lg hover:shadow-green-500/40 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 transition-all duration-300"
           >
-            <FaEnvelope />
+            <FaEnvelope className="transition-transform duration-300 group-hover:-rotate-12 group-hover:scale-110" />
             Email
           </a>
 
@@ -82,9 +82,9 @@ export default function Home() {
             href="/Shubham_Nandurkar_Resume_0626.pdf"
 			target = "_blank"
 			rel = "noopener noreferrer"
-            className="flex items-center gap-2 bg-purple-600 px-5 py-2 rounded-lg hover:bg-purple-500 hover:scale-105 transition"
+            className="group inline-flex items-center gap-2 bg-purple-600 px-5 py-2 rounded-lg shadow-md hover:bg-purple-500 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/40 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-300 transition-all duration-300"
           >
-            📄 Resume
+            <span className="transition-transform duration-300 group-hover:scale-110">📄</span> Resume
           </a>
 
         </div>
@@ -332,3 +332,4 @@ export default function Home() {
     </main>
   );
 }
+
